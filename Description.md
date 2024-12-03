@@ -130,6 +130,110 @@ This integration allows users to either upload images from their local machines 
 
 ## Key Milestones:
 
-Integrated Google Vision API for mood analysis.
-Established real-time communication with Gemini AI for story generation.
-Built a responsive and intuitive UI.
+## Vision AI Project Milestones Documentation
+
+## Backend Key Milestones
+
+### 1. User Authentication & Authorization
+Goal: Enable user signup, sign-in, and secure session management.
+Milestone 1: Implement Firebase Authentication for user sign-up and login functionality.
+Milestone 2: Develop backend routes and services to manage user authentication, including session tokens.
+Milestone 3: Ensure secure handling of user credentials and authentication states.
+Milestone 4: Integrate frontend forms with the backend to allow users to sign up and log in.
+### 2. Image Upload & Storage
+Goal: Enable users to upload images from their local machines and securely store them.
+Milestone 1: Configure Firebase Storage for image storage.
+Milestone 2: Develop an Image Upload API to handle image submissions from the frontend.
+Milestone 3: Implement image preprocessing (e.g., resizing, validating file formats) before uploading to Firebase.
+Milestone 4: Handle edge cases like failed uploads or unsupported file types.
+### 3. Image Analysis via Google Vision API
+Goal: Integrate with the Google Vision API to analyze images and extract valuable data.
+Milestone 1: Set up Google Vision API integration to send image URLs from Firebase to the API for analysis.
+Milestone 2: Process the Vision API response to extract labels, text (via OCR), and other detected elements (e.g., faces, objects).
+Milestone 3: Develop a service to handle and format the API response for further use.
+### 4. Story Generation via Gemini
+Goal: Use the analyzed image data to generate a creative narrative or story.
+Milestone 1: Integrate with Gemini API (or any story generation service) to pass image analysis data and generate stories.
+Milestone 2: Develop logic to combine extracted labels, text, and objects into a meaningful story.
+Milestone 3: Ensure the generated content is accurate and engaging for the user.
+### 5. Data Management & Security
+Goal: Ensure secure storage and efficient management of user data and image analysis results.
+Milestone 1: Set up a database (e.g., Firebase Firestore) for storing image metadata, analysis results, and user-specific data.
+Milestone 2: Implement data privacy and security measures, ensuring that user data and images are protected.
+Milestone 3: Optimize API performance for handling large volumes of image data and analysis requests.
+### 6. Imagebuddy Integration
+Goal: Integrate with the Imagebuddy API to fetch images from users’ Imagebuddy accounts.
+Milestone 1: Set up authentication with Imagebuddy to allow users to link their accounts.
+Milestone 2: Implement Imagebuddy API integration to retrieve images from the user’s account.
+Milestone 3: Process Imagebuddy images in the same flow as local uploads (storage, analysis, story generation).
+### 7. Backend Testing & Optimization
+Goal: Ensure backend reliability, performance, and scalability.
+Milestone 1: Conduct end-to-end testing of the image upload, processing, and story generation workflows.
+Milestone 2: Perform load testing to evaluate the backend under varying usage scenarios.
+Milestone 3: Implement logging and monitoring to track API performance and error rates.
+
+## Frontend Key Milestones
+
+### 1. UI/UX Design & User Flow
+Goal: Design a smooth and intuitive user interface for image upload and story display.
+Milestone 1: Create UI mockups and wireframes for core pages (sign-up/login, image upload, results).
+Milestone 2: Implement user flows from sign-up to image upload and story view.
+Milestone 3: Ensure accessibility and responsiveness across devices (mobile, tablet, desktop).
+### 2. Image Upload Interface
+Goal: Allow users to upload images from their local machines via the frontend.
+Milestone 1: Develop a user-friendly image upload form, including file input fields and drag-and-drop support.
+Milestone 2: Integrate the image upload UI with the backend, ensuring smooth data transfer to Firebase.
+Milestone 3: Implement upload progress indicators for better user experience.
+### 3. Authentication Pages
+Goal: Create intuitive and secure signup/login pages.
+Milestone 1: Design signup and login forms for user registration and authentication.
+Milestone 2: Connect the frontend authentication forms with the backend authentication API.
+Milestone 3: Implement session management to track logged-in users and store authentication tokens.
+### 4. Google Vision Results Display
+Goal: Display the results of the image analysis clearly and intuitively.
+Milestone 1: Develop a component to show Vision API results such as object labels, text (OCR), and detected faces.
+Milestone 2: Implement dynamic visualization of the analyzed content (e.g., images with detected labels or text).
+Milestone 3: Ensure a responsive design for displaying results on different screen sizes.
+### 5. Story Display
+Goal: Show the narrative generated from image analysis.
+Milestone 1: Create a dedicated story display component to showcase the generated narrative.
+Milestone 2: Ensure the generated story is formatted in a readable and engaging way.
+Milestone 3: Implement options for users to share, download, or save the generated story.
+### 6. Imagebuddy Integration
+Goal: Fetch images from Imagebuddy accounts and integrate them into the upload process.
+Milestone 1: Develop UI components to allow users to link their Imagebuddy accounts.
+Milestone 2: Integrate the Imagebuddy API to allow users to fetch images from their account.
+Milestone 3: Ensure Imagebuddy images go through the same processing pipeline as locally uploaded images.
+### 7. Responsive Design & Mobile Optimization
+Goal: Ensure a seamless experience across all devices.
+Milestone 1: Optimize the layout to be fully responsive using CSS frameworks (e.g., Bootstrap or Tailwind CSS).
+Milestone 2: Conduct testing across multiple devices to ensure usability and consistency.
+Milestone 3: Ensure fast load times and smooth interactions on mobile.
+### 8. Frontend Validation & Error Handling
+Goal: Validate user inputs and handle errors gracefully.
+Milestone 1: Implement input validation for image uploads and user forms (e.g., file size, type checks).
+Milestone 2: Provide clear error messages and user-friendly feedback on failed actions (e.g., failed upload or login).
+### 9. Frontend Testing & Optimization
+Goal: Ensure the frontend works efficiently and meets user expectations.
+Milestone 1: Conduct cross-browser testing to ensure consistent behavior across popular browsers (Chrome, Firefox, Safari, etc.).
+Milestone 2: Perform user acceptance testing (UAT) to refine UI/UX based on feedback.
+Milestone 3: Optimize frontend performance (e.g., reducing page load time, improving image rendering).
+
+## Final Integration & Launch Milestones
+
+### 1. Backend and Frontend Integration
+Goal: Ensure full integration between the frontend and backend.
+Milestone 1: Integrate image upload, user authentication, and story generation workflows between the frontend and backend.
+### 2. End-to-End Testing
+Goal: Verify that all components work as expected in a complete system.
+Milestone 1: Test the end-to-end user journey (sign up, upload, analysis, and story generation).
+Milestone 2: Resolve any bugs or integration issues.
+### 3. Deployment
+Goal: Deploy the system to production.
+Milestone 1: Deploy backend to cloud services 
+Milestone 2: Deploy frontend to hosting platforms 
+Milestone 3: Ensure all components are production-ready.
+### 4. Post-Launch Monitoring & Updates
+Goal: Monitor the system’s performance and fix any post-launch issues.
+Milestone 1: Set up monitoring and logging for both frontend and backend.
+Milestone 2: Address any post-launch bugs and optimize performance as needed.
