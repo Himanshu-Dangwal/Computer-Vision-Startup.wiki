@@ -11,7 +11,7 @@ Screenshots from our issue board demonstrate the project's systematic approach, 
 
 5 Screenshots
 
-**## Code File Overview:**
+## Code File Overview:
 
 * app.js: Serves as the backbone of the app, managing core logic, routing, and integrations.
 * visionApi.js: Facilitates communication with the Google Vision API, processing image data to extract mood insights.
@@ -19,7 +19,7 @@ Screenshots from our issue board demonstrate the project's systematic approach, 
 * firebaseConfig.js: Manages data storage operations in Google Firestore.
 * uiComponents.js: Defines reusable React components for building an interactive user interface.
 
-**## Key Milestones:**
+## Key Milestones:
 
 Integrated Google Vision API for mood analysis.
 Established real-time communication with Gemini AI for story generation.
