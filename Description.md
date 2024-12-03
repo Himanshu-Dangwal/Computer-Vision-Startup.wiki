@@ -300,6 +300,7 @@ Goal: Deploy the system to production.<br />
 Milestone 1: Deploy backend to cloud services <br /> 
 
 Milestone 2: Deploy frontend to hosting platforms <br /> 
+
 Milestone 3: Ensure all components are production-ready.<br /> 
 
 ### 4. Post-Launch Monitoring & Updates
