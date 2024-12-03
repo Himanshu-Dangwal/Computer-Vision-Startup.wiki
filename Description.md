@@ -16,8 +16,8 @@ Screenshots from our issue board demonstrate the project's systematic approach, 
 ### Front-end
 
 ### About.jsx
-Purpose: Represents the "About" section of the application.
-Details: Typically includes information about the organization, product, or service. This component might contain details such as the mission statement, values, team bios, and history. It could also include engaging visuals like timelines or team photos to enhance user engagement.
+**Purpose:** Represents the "About" section of the application.\n
+**Details:** Typically includes information about the organization, product, or service. This component might contain details such as the mission statement, values, team bios, and history. It could also include engaging visuals like timelines or team photos to enhance user engagement.
 ### AuthPage.jsx
 **Purpose:** Manages user authentication workflows.
 **Details:** Implements user login and registration forms. It might include features like input validation (e.g., using libraries like Joi), integration with backend APIs for user authentication, and error handling for invalid credentials. It could also offer "Forgot Password" and "Social Login" options for enhanced user experience.
