@@ -11,9 +11,9 @@ Screenshots from our issue board demonstrate the project's systematic approach, 
 
 5 Screenshots
 
-## Code File Overview:
+# Code File Overview:
 
-### Front-end
+## Front-end
 
 ### About.jsx
 **Purpose:** Represents the "About" section of the application.<br />
