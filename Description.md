@@ -50,13 +50,18 @@ The Vision Backend serves as the primary interface for the user to interact with
 **Components and Functionality:**
 
 **User Authentication:**
-Signup and Sign-In: The Vision Backend handles user registration and login, ensuring that users can securely access the application. This can be implemented using Firebase Authentication or another authentication service.
-User Management: After sign-in, the backend associates uploaded images and analysis results with the authenticated user, ensuring data privacy and personalization.<br />
+Signup and Sign-In: The Vision Backend handles user registration and login, ensuring that users can securely access the application. This can be implemented using Firebase Authentication or another authentication service.<br />
+
+**User Management:** After sign-in, the backend associates uploaded images and analysis results with the authenticated user, ensuring data privacy and personalization.<br />
+
 **Image Upload:**
-Image Upload from Local Machine: Users upload images directly from their local machine through the frontend interface. These images are sent to the Vision Backend.
-Image Preprocessing: Before sending to the cloud for storage and analysis, the backend may perform basic image preprocessing (such as resizing or validation) to ensure the images are ready for further steps.<br />
+Image Upload from Local Machine: Users upload images directly from their local machine through the frontend interface. These images are sent to the Vision Backend.<br />
+
+**Image Preprocessing:** Before sending to the cloud for storage and analysis, the backend may perform basic image preprocessing (such as resizing or validation) to ensure the images are ready for further steps.<br />
+
 **Integration with Cloud Backend:**
 Once the image is uploaded and preprocessed, the Vision Backend sends the image to the Cloud Backend (Firebase) for storage and further analysis.
+
 ### 2. Cloud Backend (Firebase)
 The Cloud Backend ensures the images are securely stored and manages the interaction with the Google Vision API for image analysis.
 
@@ -65,12 +70,15 @@ The Cloud Backend ensures the images are securely stored and manages the interac
 **Firebase Storage:**
 Image Storage: The uploaded image is securely stored in Firebase Storage. It provides a scalable cloud solution for managing image files.
 Storage URL: After storage, Firebase generates a URL for the image, which can be used for retrieval and further processing.<br />
+
 **Google Vision API Integration:**
 The backend retrieves the image URL from Firebase and sends it to the Google Vision API for analysis (e.g., object detection, text extraction via OCR, label detection).
 The API returns a structured response containing information about the image, such as detected labels, objects, text, and possibly other features like facial recognition or sentiment analysis.<br />
+
 **Story Generation via Gemini:**
 The structured data from the Google Vision API (such as labels or detected objects) is passed to Gemini, which generates a creative narrative or story based on the analysis.
 Gemini uses the analyzed data to produce a human-readable story or description related to the image.<br />
+
 **Final Output:**
 The generated story or other analysis results are sent back to the user, completing the image processing and story generation cycle.
 ### 3. Imagebuddy Backend (Third-Party Integration)
@@ -80,32 +88,44 @@ The Imagebuddy Backend is a third-party service that allows users to fetch image
 
 **Image Retrieval from Imagebuddy:**
 Users authenticate with Imagebuddy and link their accounts to fetch images from their Imagebuddy library.
-The Imagebuddy Backend communicates with Imagebuddy’s API to retrieve the images requested by the user.
-**Image Transfer to Cloud Backend:**<br />
+The Imagebuddy Backend communicates with Imagebuddy’s API to retrieve the images requested by the user.<br />
+
+**Image Transfer to Cloud Backend:**
 After fetching the image from Imagebuddy, the backend sends it to the Cloud Backend (Firebase) for storage, just like with user-uploaded images.
 The same process applies: the image is stored in Firebase Storage, and its URL is retrieved for further processing by the Google Vision API.<br />
+
 **Integration with Google Vision API & Gemini:**
 The image from Imagebuddy is sent to the Google Vision API for analysis and then processed by Gemini for story generation, just like a locally uploaded image.
+
 ### End-to-End Workflow Summary
 **User Image Upload (Vision Backend):**
 The user uploads an image from their local machine through the frontend, which is handled by the Vision Backend.
 The Vision Backend manages user signup/sign-in, processes the image, and sends it to the Cloud Backend for storage.<br />
+
 **Image from Imagebuddy (Imagebuddy Backend):**
 A user retrieves an image from their Imagebuddy account.
 The Imagebuddy Backend fetches the image and sends it to the Cloud Backend for storage and further processing.<br />
+
 **Image Storage (Cloud Backend):**
 Both locally uploaded images and images fetched from Imagebuddy are stored securely in Firebase Storage.
 A URL is generated for the image, which is then used for analysis.<br />
+
 **Image Analysis (Google Vision API):**
 The image is sent to the Google Vision API for analysis. The API returns useful data such as labels, text (via OCR), or other image attributes.<br />
+
 **Story Generation (Gemini):**
 The output from Google Vision (labels, text, objects) is passed to Gemini to generate a narrative or story.<br />
+
 **Final Output:**
 The story or analysis results are returned to the user through the frontend, completing the process.<br />
+
 ### How They All Work Together
 **Vision Backend:** Manages the user interface for sign-up, sign-in, and image upload from local machines.<br />
+
 **Cloud Backend:** Handles image storage in Firebase and analysis using Google Vision API, followed by story generation via Gemini.<br />
+
 **Imagebuddy Backend:** Fetches images from the user’s Imagebuddy account and sends them to the Cloud Backend for the same analysis and story generation pipeline.<br />
+
 This integration allows users to either upload images from their local machines or fetch images from their Imagebuddy account, ensuring a smooth workflow across different image sources while leveraging powerful AI for analysis and content generation.
 
 ## Key Milestones:
