@@ -1,6 +1,7 @@
 ### Deployed Application URL
 **URL:**
 
+### Vision AI
 **Vision AI** is a cutting-edge application that combines the power of advanced AI technologies to deliver a personalized storytelling experience like no other.
 
 At its core, the app utilizes the Google Vision API to analyze the emotional cues from user-uploaded photos. Whether it’s joy, sadness, contemplation, or excitement, the API processes visual data to accurately detect the mood conveyed in the image. These insights are then seamlessly integrated with Gemini AI, an advanced language model designed to craft unique, engaging, and mood-specific narratives.
